@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ECE8E0"/>
+      <stop offset="100%" stop-color="#DDD6C8"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="50%" cy="44%" r="48%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#141413" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="400" cy="360" r="320" fill="url(#spot)"/>
+  <ellipse cx="400" cy="635" rx="195" ry="26" fill="#141413" opacity="0.09"/>
+  <g filter="url(#shadow)">
+    
+      <g transform="rotate(-12 400 400)">
+        <path d="M255 390 C255 215, 545 215, 545 390" fill="none" stroke="#1C1917" stroke-width="28" stroke-linecap="round"/>
+        <ellipse cx="265" cy="460" rx="58" ry="86" fill="#292524"/>
+        <ellipse cx="265" cy="460" rx="34" ry="58" fill="#1C1917"/>
+        <ellipse cx="535" cy="460" rx="58" ry="86" fill="#292524"/>
+        <ellipse cx="535" cy="460" rx="34" ry="58" fill="#1C1917"/>
+        <circle cx="535" cy="460" r="14" fill="#B45309"/>
+      </g>
+    
+  </g>
+  <text x="48" y="752" font-family="system-ui,-apple-system,sans-serif" font-size="18" letter-spacing="3" fill="#292524" opacity="0.65">AETHER STUDIO // PROFILE</text>
+</svg>

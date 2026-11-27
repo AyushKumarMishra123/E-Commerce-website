@@ -1,0 +1,45 @@
+:root {
+  /* Palette - Warm editorial modern retail */
+  --bg-page: #faf9f6;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f3f0ea;
+  --bg-muted: #e9e4da;
+  --bg-dark: #181715;
+
+  --ink-primary: #181715;
+  --ink-secondary: #57534e;
+  --ink-muted: #78716c;
+  --ink-inverse: #faf9f6;
+
+  --accent: #b45309;
+  --accent-hover: #92400e;
+  --accent-soft: #fef3c7;
+  --brand-primary: #1c1917;
+  --brand-primary-hover: #292524;
+
+  --border-subtle: #e7e2d8;
+  --border-strong: #c7bfb2;
+
+  --success: #15803d;
+  --success-bg: #f0fdf4;
+  --danger: #b91c1c;
+  --danger-bg: #fef2f2;
+
+  --font-sans: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(24, 23, 21, 0.05);
+  --shadow-md: 0 10px 28px -8px rgba(24, 23, 21, 0.1);
+  --shadow-lg: 0 24px 48px -12px rgba(24, 23, 21, 0.16);
+
+  --container-max: 1280px;
+  --focus-ring: #b45309;
+
+  /* Only transition named list/cart elements, never the whole root */
+  view-transition-name: none;
+}
